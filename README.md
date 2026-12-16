@@ -2,7 +2,7 @@
 
 **AI / ML Engineer & Full-Stack Developer** building intelligent systems, autonomous agents, and clean web applications. I enjoy turning complex ideas into practical, modular software—from deep-learning pipelines built from scratch to lightweight full-stack tools.
 
-🎓 **B.Tech CSE (AI & ML)** · 💻 **Python, TypeScript/JavaScript, HTML/CSS, SQL**
+🎓 **BCA** · 💻 **Python, TypeScript/JavaScript, HTML/CSS, SQL**
 
 ---
 
